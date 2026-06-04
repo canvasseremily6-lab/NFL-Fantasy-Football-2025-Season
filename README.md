@@ -1,5 +1,5 @@
 # NFL-Fantasy-Football-2025-Season
-Python code for downloading nflreadpy data from the fantasy football opportunity and rosters respositories that creates visualizations based upon user interaction. There is a focus on individual player performance across the season as well as interactive abilities to gain more insight regarding fantasy point break down, weekly performance, and relationships between other players. Learn more about your favorite NFL players through interaction with plotly dash plots. 
+Python code for downloading nflreadpy data from the fantasy football opportunity and rosters respositories that creates visualizations based upon user interaction. There is a focus on individual player performance across the season as well as interactive abilities to gain more insight regarding fantasy point break down, weekly performance, and relationships between conferences. Learn more about your favorite NFL players through interaction with plotly dash plots. 
 
 ## Tech StackS
 * Python
